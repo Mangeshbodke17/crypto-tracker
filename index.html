@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crypto Market Table</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      padding: 20px; 
+      background-color: #121212;
+      color: #fff;
+    }
+    h1 { text-align: center; margin-bottom: 20px; }
+    input, button { 
+      padding: 8px; 
+      margin: 5px; 
+      border: none; 
+      border-radius: 5px;
+    }
+    input { width: 200px; }
+    button { background-color: #333; color: white; cursor: pointer; }
+    button:hover { background-color: #555; }
+
+    table { 
+      width: 100%; 
+      border-collapse: collapse; 
+      margin-top: 20px; 
+      background-color: #1e1e1e;
+    }
+    th, td { 
+      border: 1px solid #444; 
+      padding: 10px; 
+      text-align: center; 
+    }
+    th { background-color: #333; }
+    img { width: 24px; height: 24px; }
+    .positive { color: #4caf50; }
+    .negative { color: #f44336; }
+  </style>
+</head>
+<body>
+  <h1>Crypto Market Data</h1>
+
+  <input type="text" id="searchInput" placeholder="Search by name or symbol">
+  <button onclick="handleSearch()">Search</button>
+  <button onclick="sortByMarketCap()">Sort by Market Cap</button>
+  <button onclick="sortByChange()">Sort by 24h Change %</button>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Image</th>
+        <th>Name</th>
+        <th>Symbol</th>
+        <th>Current Price ($)</th>
+        <th>Total Volume</th>
+        <th>Market Cap</th>
+        <th>Change (24h %)</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="app.js">
+   
+  </script>
+</body>
+</html>
